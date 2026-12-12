@@ -1,0 +1,143 @@
+{
+  "dataset": "MovieLens 100K",
+  "archive_sha256": "50d2a982c66986937beb9ffb3aa76efe955bf3d5c6b761f4e3a7cd717c6a3229",
+  "seed": 3106,
+  "users": 943,
+  "movies": 1682,
+  "ratings": 100000,
+  "train_ratings": 70418,
+  "validation_users": 471,
+  "test_users": 472,
+  "validation_ratings": 14610,
+  "test_ratings": 14972,
+  "settings": {
+    "neighbours": 30,
+    "min_common": 5,
+    "similarity_shrinkage": 10,
+    "min_film_ratings": 5,
+    "min_shared_candidates": 5,
+    "favourite_percentile": 0.6666666666666666,
+    "gap_cutoff_stars": 0.5
+  },
+  "tuning": {
+    "selected_scale": 1.5,
+    "eligible_pairs": 10196,
+    "possible_pairs": 110685,
+    "grid": [
+      {
+        "scale": 0.25,
+        "joint_favourite_rate": 0.3529815613966261,
+        "mean_stars": 4.153148293448411
+      },
+      {
+        "scale": 0.5,
+        "joint_favourite_rate": 0.3527854060415849,
+        "mean_stars": 4.153491565319733
+      },
+      {
+        "scale": 1.0,
+        "joint_favourite_rate": 0.35327579442918794,
+        "mean_stars": 4.154668497449981
+      },
+      {
+        "scale": 1.5,
+        "joint_favourite_rate": 0.35347194978422913,
+        "mean_stars": 4.155256963515104
+      },
+      {
+        "scale": 2.0,
+        "joint_favourite_rate": 0.35327579442918794,
+        "mean_stars": 4.155060808160063
+      }
+    ]
+  },
+  "test": {
+    "possible_pairs": 111156,
+    "eligible_pairs": 11431,
+    "represented_users": 346,
+    "mean_candidates": 8.215991601784621,
+    "knn_heldout_ratings": 14972,
+    "knn_mae": 0.7189012831462931,
+    "knn_rmse": 0.9207595282600806,
+    "groups": {
+      "all": {
+        "raw": {
+          "pairs": 11431,
+          "joint_favourite_hits": 4732,
+          "joint_favourite_rate": 0.4139620330679731,
+          "mean_stars": 4.2707549645700285,
+          "mean_lower_percentile": 0.5777849691151439,
+          "pick_differs_from_raw": 0
+        },
+        "percentile": {
+          "pairs": 11431,
+          "joint_favourite_hits": 4734,
+          "joint_favourite_rate": 0.4141369958883737,
+          "mean_stars": 4.267343189572216,
+          "mean_lower_percentile": 0.5770953019481865,
+          "pick_differs_from_raw": 271
+        },
+        "adaptive": {
+          "pairs": 11431,
+          "joint_favourite_hits": 4738,
+          "joint_favourite_rate": 0.41448692152917505,
+          "mean_stars": 4.2698364097629256,
+          "mean_lower_percentile": 0.5778515718607645,
+          "pick_differs_from_raw": 112
+        }
+      },
+      "similar": {
+        "raw": {
+          "pairs": 7213,
+          "joint_favourite_hits": 2870,
+          "joint_favourite_rate": 0.39789269374740055,
+          "mean_stars": 4.294052405379176,
+          "mean_lower_percentile": 0.5762680831114207,
+          "pick_differs_from_raw": 0
+        },
+        "percentile": {
+          "pairs": 7213,
+          "joint_favourite_hits": 2869,
+          "joint_favourite_rate": 0.39775405517815055,
+          "mean_stars": 4.291487591848052,
+          "mean_lower_percentile": 0.5754238203109899,
+          "pick_differs_from_raw": 152
+        },
+        "adaptive": {
+          "pairs": 7213,
+          "joint_favourite_hits": 2871,
+          "joint_favourite_rate": 0.3980313323166505,
+          "mean_stars": 4.294329682517676,
+          "mean_lower_percentile": 0.5764471668858829,
+          "pick_differs_from_raw": 38
+        }
+      },
+      "different": {
+        "raw": {
+          "pairs": 4218,
+          "joint_favourite_hits": 1862,
+          "joint_favourite_rate": 0.44144144144144143,
+          "mean_stars": 4.2309151256519675,
+          "mean_lower_percentile": 0.5803789232983411,
+          "pick_differs_from_raw": 0
+        },
+        "percentile": {
+          "pairs": 4218,
+          "joint_favourite_hits": 1865,
+          "joint_favourite_rate": 0.4421526789947843,
+          "mean_stars": 4.226055002370792,
+          "mean_lower_percentile": 0.5799536227279318,
+          "pick_differs_from_raw": 119
+        },
+        "adaptive": {
+          "pairs": 4218,
+          "joint_favourite_hits": 1867,
+          "joint_favourite_rate": 0.44262683736367947,
+          "mean_stars": 4.227951635846373,
+          "mean_lower_percentile": 0.5802531776179224,
+          "pick_differs_from_raw": 74
+        }
+      }
+    }
+  }
+}
